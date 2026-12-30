@@ -207,7 +207,7 @@ Exemplo inventado: Belmiro Curió saiu da Vila do Cedro com a mulher e quatro fi
 
 Exemplo inventado: a busca de `Passaporte de Bento Jatobá` volta um item `PT/ADLRA/...` de 1913. A ficha diz 20 anos, natural da aldeia do Cedro, destino Santos.
 
-*Engana* porque a busca traz nomes parecidos junto, a ficha pode não ter imagem, e nome comum pode ser de outra pessoa. Zero não prova que não houve passaporte. Testado em 29/12/2026 no distrito de Leiria: a busca de um nome real trouxe um só item de lá, e a ficha abriu com a idade, a aldeia e o destino. Outros distritos, não testamos por este caminho.
+*Engana* porque a busca traz nomes parecidos junto, a ficha pode não ter imagem, e nome comum pode ser de outra pessoa. Zero não prova que não houve passaporte. Testado em 29/12/2026 no distrito de Leiria: a busca de um nome real trouxe um só item de lá, e a ficha abriu com a idade, a aldeia e o destino. Outros distritos, não testamos por este caminho. Dica de [brunommon](https://github.com/brunommon), no [PR 613](https://github.com/jotage0410/genealogia-brasil/pull/613).
 
 **Veio do Minho?** O Digitarq tem a [série de passaportes de Viana do Castelo](https://digitarq.arquivos.pt/documentDetails/d5f2921799f540d5bd59958ff03afe5e), de 1835 em diante. Parte dela tem ficha por nome: vimos fichas de 1842 a 1858 e de junho de 1912 a dezembro de 1919. Dica de [danielaraujoadv](https://github.com/danielaraujoadv), no [PR 95](https://github.com/jotage0410/genealogia-brasil/pull/95).
 1. Na busca do Digitarq, escreva `Registo de passaporte` e a **freguesia**. Ou `passaporte`, o concelho e o sobrenome. Use a grafia de hoje: Manuel, não Manoel.
