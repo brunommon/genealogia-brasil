@@ -198,6 +198,17 @@ Exemplo inventado: Belmiro Curió saiu da Vila do Cedro com a mulher e quatro fi
 
 *Engana* porque tirar passaporte não prova que a pessoa embarcou, e o registro que vimos não diz o navio. Num deles a descrição dava 9 anos a uma criança, e a imagem diz 9 meses. O site também recusa por um tempo quem abre páginas rápido demais: vá devagar.
 
+**Só sabe o distrito, e não o concelho?** Dá para pedir a ficha ao Digitarq por endereço, sem login, e ler nela a aldeia da pessoa. Serve quando o documento do Brasil diz só "natural de Leiria", por exemplo.
+
+1. Abra no navegador, trocando o nome: `https://digitarq.arquivos.pt/api/docs/search?query="Passaporte de Bento Jatobá"&dateInitial=1890-01-01&dateFinal=1930-12-31&fromIndex=0`. Vêm 10 resultados por vez: para os próximos, troque `fromIndex` por 10, 20.
+2. Fique com os itens cuja referência (`referenceCode`) começa pela sigla do arquivo do distrito. Em Leiria é `PT/ADLRA/`.
+3. Copie o `id` do item e abra `https://digitarq.arquivos.pt/api/docs/details/ID`. O campo `description` pode trazer idade, filiação, naturalidade, residência e destino.
+4. Tente também `Registo de passaporte de Bento Jatobá`: o título muda de um arquivo para outro.
+
+Exemplo inventado: a busca de `Passaporte de Bento Jatobá` volta um item `PT/ADLRA/...` de 1913. A ficha diz 20 anos, natural da aldeia do Cedro, destino Santos.
+
+*Engana* porque a busca traz nomes parecidos junto, a ficha pode não ter imagem, e nome comum pode ser de outra pessoa. Zero não prova que não houve passaporte. Testado em 29/12/2026 no distrito de Leiria: a busca de um nome real trouxe um só item de lá, e a ficha abriu com a idade, a aldeia e o destino. Outros distritos, não testamos por este caminho.
+
 **Veio do Minho?** O Digitarq tem a [série de passaportes de Viana do Castelo](https://digitarq.arquivos.pt/documentDetails/d5f2921799f540d5bd59958ff03afe5e), de 1835 em diante. Parte dela tem ficha por nome: vimos fichas de 1842 a 1858 e de junho de 1912 a dezembro de 1919. Dica de [danielaraujoadv](https://github.com/danielaraujoadv), no [PR 95](https://github.com/jotage0410/genealogia-brasil/pull/95).
 1. Na busca do Digitarq, escreva `Registo de passaporte` e a **freguesia**. Ou `passaporte`, o concelho e o sobrenome. Use a grafia de hoje: Manuel, não Manoel.
 2. Ponha a data inicial e a final ao lado, como `1912-06-01` e `1919-12-31`.
